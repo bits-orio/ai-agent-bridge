@@ -11,8 +11,8 @@ jobs:
   service:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-go@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
         with:
           go-version-file: service/go.mod
       - name: service, gofmt / vet / test / build
@@ -29,7 +29,7 @@ jobs:
   companion-mod:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Install lua5.4
         # lua5.4 gives luac5.4 for the syntax check. liblua5.4-0 is the shared
